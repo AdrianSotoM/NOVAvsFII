@@ -1,0 +1,1 @@
+42255_2026_1619_MOESM4_ESM.xlsx is Supplementary Data from Hutelin Z, et al. Nat Metab 2026;8:2152–2164, https://doi.org/10.1038/s42255-026-01619-4, redistributed unmodified under CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/).
